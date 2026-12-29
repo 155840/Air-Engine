@@ -26,6 +26,3 @@ SolidWorks
 **Original Project:** Year 2 (2024)
 
 
-### Project Scope
-
-Simplified 13-component CAD assembly developed for engineering portfolio documentation.
