@@ -23,6 +23,6 @@ SolidWorks
 
 **Module:** Aviation Maintenance Practices**
 
-**Original Project:** Year 2 (2024)
+**Year:** Year 2 (2024)
 
 
